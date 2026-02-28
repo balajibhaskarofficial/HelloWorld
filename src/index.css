@@ -1,0 +1,11 @@
+/* Global styles for Hello World Google Replica */
+body {
+  margin: 0;
+  font-family: arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}

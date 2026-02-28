@@ -1,0 +1,13 @@
+.logo {
+  font-size: 90px;
+  font-weight: normal;
+  color: #4285f4;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .logo {
+    font-size: 60px;
+  }
+}
